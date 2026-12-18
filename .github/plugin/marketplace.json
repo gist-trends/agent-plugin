@@ -1,0 +1,19 @@
+{
+  "name": "gist-trends",
+  "owner": {
+    "name": "Gist",
+    "email": "gist@the-alt.co"
+  },
+  "metadata": {
+    "description": "Gist: Emerging trends, keywords & content ideas from social conversations.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "gist",
+      "source": "./",
+      "description": "Trends from what people say on social - keywords & topics with growth metrics, sources and context.",
+      "version": "1.0.0"
+    }
+  ]
+}

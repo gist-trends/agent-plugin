@@ -1,0 +1,29 @@
+{
+  "name": "gist",
+  "displayName": "Gist",
+  "version": "1.0.0",
+  "description": "Trends from what people say on social - keywords & topics with growth metrics, sources and context.",
+  "author": {
+    "name": "Gist",
+    "email": "gist@the-alt.co"
+  },
+  "homepage": "https://gist.the-alt.co",
+  "repository": "https://github.com/gist-trends/agent-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "trends",
+    "social-listening",
+    "keywords",
+    "content-ideas",
+    "market-research",
+    "mcp"
+  ],
+  "category": "data",
+  "tags": [
+    "trends",
+    "social",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

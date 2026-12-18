@@ -1,0 +1,20 @@
+{
+  "name": "gist-trends",
+  "interface": {
+    "displayName": "Gist"
+  },
+  "plugins": [
+    {
+      "name": "gist",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Research"
+    }
+  ]
+}

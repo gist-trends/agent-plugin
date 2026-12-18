@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Gist">
+  <!-- The Gist mark: the nav's concentric-ring dot, reduced to one ring and a
+       core so it still reads at 16px. Leaf field, cream mark. -->
+  <rect width="64" height="64" rx="15" fill="#5a9e3f" />
+  <circle cx="32" cy="32" r="18" fill="none" stroke="#fffdf1" stroke-width="6" />
+  <circle cx="32" cy="32" r="7" fill="#fffdf1" />
+</svg>

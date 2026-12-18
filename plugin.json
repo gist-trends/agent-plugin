@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gist",
+  "version": "1.0.0",
+  "description": "Trends from what people say on social - keywords & topics with growth metrics, sources and context.",
+  "author": {
+    "name": "Gist",
+    "email": "gist@the-alt.co",
+    "url": "https://gist.the-alt.co"
+  },
+  "homepage": "https://gist.the-alt.co",
+  "repository": "https://github.com/gist-trends/agent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "trends",
+    "social-listening",
+    "keywords",
+    "content-ideas",
+    "market-research",
+    "mcp"
+  ]
+}

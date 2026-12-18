@@ -1,0 +1,40 @@
+{
+  "name": "gist",
+  "version": "1.0.0",
+  "description": "Trends from what people say on social - keywords & topics with growth metrics, sources and context.",
+  "author": {
+    "name": "Gist",
+    "email": "gist@the-alt.co",
+    "url": "https://gist.the-alt.co"
+  },
+  "homepage": "https://gist.the-alt.co",
+  "repository": "https://github.com/gist-trends/agent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "trends",
+    "social-listening",
+    "keywords",
+    "content-ideas",
+    "market-research",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Gist",
+    "shortDescription": "Emerging trends, keywords & content ideas from social conversations",
+    "longDescription": "Gist brings emerging trends, keywords & content ideas from social conversations into your agent. Trends from what people say on social - keywords & topics with growth metrics, sources and context, plus cited answers on what people are saying and why.",
+    "developerName": "Myalt Retail Tech Private Limited",
+    "category": "Research",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://gist.the-alt.co",
+    "privacyPolicyURL": "https://gist.the-alt.co/privacy",
+    "termsOfServiceURL": "https://gist.the-alt.co/terms",
+    "defaultPrompt": [
+      "What is emerging in skincare this week?",
+      "Give me content ideas from trending travel conversations."
+    ],
+    "brandColor": "#5a9e3f"
+  }
+}

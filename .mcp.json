@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gist": {
+      "type": "http",
+      "url": "https://gist-api.the-alt.co/mcp"
+    }
+  }
+}
