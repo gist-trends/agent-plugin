@@ -37,21 +37,21 @@ Sign-in is OAuth: your agent opens a browser to connect your Gist account. No AP
 
 ```
 /plugin marketplace add gist-trends/agent-plugin
-/plugin install gist@gist-trends
+/plugin install gist-social-intelligence@gist-trends
 ```
 
 **Codex**
 
 ```
 codex plugin marketplace add gist-trends/agent-plugin
-codex plugin add gist@gist-trends
+codex plugin add gist-social-intelligence@gist-trends
 ```
 
 **GitHub Copilot CLI**
 
 ```
 copilot plugin marketplace add gist-trends/agent-plugin
-copilot plugin install gist@gist-trends
+copilot plugin install gist-social-intelligence@gist-trends
 ```
 
 **VS Code and other [Agent Plugins](https://agent-plugins.org) clients:** install from source with this repository's URL. In VS Code, run **Chat: Install Plugin From Source**.
