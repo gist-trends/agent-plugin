@@ -1,7 +1,7 @@
 {
   "name": "gist-social-intelligence",
   "displayName": "Gist Social Intelligence",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Trends from what people say on social - keywords & topics with growth metrics, sources and context.",
   "author": {
     "name": "Gist",
@@ -19,7 +19,7 @@
     "market-research",
     "mcp"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://gist.the-alt.co/docs",
   "supportUrl": "https://gist.the-alt.co/contact",
   "privacyPolicyUrl": "https://gist.the-alt.co/privacy",
