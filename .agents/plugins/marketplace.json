@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "gist",
+      "name": "gist-social-intelligence",
       "source": {
         "source": "local",
         "path": "./"

@@ -7,7 +7,7 @@
   "description": "Gist: Emerging trends, keywords & content ideas from social conversations.",
   "plugins": [
     {
-      "name": "gist",
+      "name": "gist-social-intelligence",
       "source": "./",
       "description": "Trends from what people say on social - keywords & topics with growth metrics, sources and context.",
       "version": "1.0.0"
