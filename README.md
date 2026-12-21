@@ -1,15 +1,10 @@
 ![Gist Social Intelligence](assets/logo.svg)
 
-<h1 align="center">Gist Social Intelligence</h1>
+# Gist Social Intelligence
 
-<p align="center">Emerging trends, keywords &amp; content ideas from social conversations.</p>
+Emerging trends, keywords & content ideas from social conversations.
 
-<p align="center">
-  <a href="https://gist.the-alt.co">Website</a> ·
-  <a href="https://gist.the-alt.co/docs">Docs</a> ·
-  <a href="https://gist.the-alt.co/privacy">Privacy</a> ·
-  <a href="https://gist.the-alt.co/terms">Terms</a>
-</p>
+[Website](https://gist.the-alt.co) · [Docs](https://gist.the-alt.co/docs) · [Privacy](https://gist.the-alt.co/privacy) · [Terms](https://gist.the-alt.co/terms)
 
 Trends from what people say on social - keywords & topics with growth metrics, sources and context. This plugin connects your AI agent to the hosted Gist MCP server.
 
