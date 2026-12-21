@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4
+
+- Claude plugin moved to its own folder, with its own README.
+- Listing icon uses the standard rounded Gist logo.
+
 ## 1.0.3
 
 - Author and marketplace owner: Myalt Retail Tech Private Limited.
