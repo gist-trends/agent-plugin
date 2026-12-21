@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "gist-social-intelligence",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Trends from what people say on social - keywords & topics with growth metrics, sources and context.",
   "author": {
     "name": "Myalt Retail Tech Private Limited",

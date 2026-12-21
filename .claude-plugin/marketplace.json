@@ -8,9 +8,9 @@
   "plugins": [
     {
       "name": "gist-social-intelligence",
-      "source": "./",
+      "source": "./plugins/claude",
       "description": "Trends from what people say on social - keywords & topics with growth metrics, sources and context.",
-      "version": "1.0.3"
+      "version": "1.0.4"
     }
   ]
 }
