@@ -1,8 +1,12 @@
 # Changelog
 
+## 1.0.2
+
+- Listing icon moved to the directory's standard location in the Claude manifest folder.
+
 ## 1.0.1
 
-- Claude directory listing fields in `.claude-plugin/plugin.json`: icon (`assets/logo.png`), documentation, support, privacy policy and terms URLs.
+- Claude directory listing fields in `.claude-plugin/plugin.json`: icon, documentation, support, privacy policy and terms URLs.
 - README: all four tools listed, and a Data and privacy section.
 
 ## 1.0.0
