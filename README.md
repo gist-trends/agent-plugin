@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/logo.svg" width="72" alt="Gist"></p>
 
-<h1 align="center">Gist</h1>
+<h1 align="center">Gist Social Intelligence</h1>
 
 <p align="center">Emerging trends, keywords &amp; content ideas from social conversations.</p>
 

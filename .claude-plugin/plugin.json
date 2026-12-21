@@ -1,5 +1,6 @@
 {
   "name": "gist",
+  "displayName": "Gist Social Intelligence",
   "version": "1.0.0",
   "description": "Trends from what people say on social - keywords & topics with growth metrics, sources and context.",
   "author": {
