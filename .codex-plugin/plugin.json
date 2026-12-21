@@ -20,7 +20,7 @@
   ],
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "Gist",
+    "displayName": "Gist Social Intelligence",
     "shortDescription": "Emerging trends, keywords & content ideas from social conversations",
     "longDescription": "Gist brings emerging trends, keywords & content ideas from social conversations into your agent. Trends from what people say on social - keywords & topics with growth metrics, sources and context, plus cited answers on what people are saying and why.",
     "developerName": "Myalt Retail Tech Private Limited",
