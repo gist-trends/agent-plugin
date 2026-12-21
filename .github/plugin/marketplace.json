@@ -1,7 +1,7 @@
 {
   "name": "gist-trends",
   "owner": {
-    "name": "Gist",
+    "name": "Myalt Retail Tech Private Limited",
     "email": "gist@the-alt.co"
   },
   "metadata": {
@@ -13,7 +13,7 @@
       "name": "gist-social-intelligence",
       "source": "./",
       "description": "Trends from what people say on social - keywords & topics with growth metrics, sources and context.",
-      "version": "1.0.2"
+      "version": "1.0.3"
     }
   ]
 }

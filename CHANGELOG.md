@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3
+
+- Author and marketplace owner: Myalt Retail Tech Private Limited.
+- README logo shown at its intended small size on GitHub.
+
 ## 1.0.2
 
 - Listing icon moved to the directory's standard location in the Claude manifest folder.
