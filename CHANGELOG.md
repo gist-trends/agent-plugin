@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5
+
+- Author and marketplace owner shown as Myalt.
+
 ## 1.0.4
 
 - Claude plugin moved to its own folder, with its own README.
