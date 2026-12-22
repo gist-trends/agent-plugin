@@ -1,10 +1,10 @@
 {
   "name": "gist-social-intelligence",
   "displayName": "Gist Social Intelligence",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Trends from what people say on social - keywords & topics with growth metrics, sources and context.",
   "author": {
-    "name": "Myalt Retail Tech Private Limited",
+    "name": "Myalt",
     "email": "gist@the-alt.co"
   },
   "homepage": "https://gist.the-alt.co",
