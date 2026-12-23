@@ -12,8 +12,8 @@
     {
       "name": "gist-social-intelligence",
       "source": "./",
-      "description": "Trends from what people say on social - keywords & topics with growth metrics, sources and context.",
-      "version": "1.0.5"
+      "description": "Discover a category's hot topics and emerging keywords, add them to your AI content and research flows. Based on Instagram, TikTok and X.",
+      "version": "1.0.6"
     }
   ]
 }

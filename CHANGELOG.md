@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.6
+
+- New description.
+- Keywords and tags tidied.
+- Claude plugin author and marketplace owner shown as Myalt Retail Tech Private Limited.
+
 ## 1.0.5
 
 - Author and marketplace owner shown as Myalt.
