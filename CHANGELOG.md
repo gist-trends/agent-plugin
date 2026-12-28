@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7
+
+- ChatGPT listing details: name, descriptions, category, links, starter prompts and icon.
+
 ## 1.0.6
 
 - New description.
