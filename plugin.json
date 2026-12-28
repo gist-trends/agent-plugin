@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "gist-social-intelligence",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Discover a category's hot topics and emerging keywords, add them to your AI content and research flows. Based on Instagram, TikTok and X.",
   "author": {
     "name": "Myalt",
@@ -17,5 +17,83 @@
     "keywords",
     "content-ideas",
     "market-research"
-  ]
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Gist Social Intelligence",
+        "shortDescription": "Trends & keywords from social",
+        "longDescription": "Let agents discover any category's hot topics and emerging keywords from public conversations on Instagram, TikTok and X, and bring them into your content and creative pipelines. Ask what's trending in a category to get emerging or prevalent trends with their keywords, growth, share of voice and search intent. Ask what people are saying about a trend to get a summary with citations to the posts behind it. Check whether a phrase is rising or fading with a week-by-week trendline. Use it to plan content, spot new angles early and ground research in what people actually discuss.",
+        "developerName": "Myalt",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://gist.the-alt.co",
+        "supportURL": "https://gist.the-alt.co/contact",
+        "privacyPolicyURL": "https://gist.the-alt.co/privacy",
+        "termsOfServiceURL": "https://gist.the-alt.co/terms",
+        "defaultPrompt": [
+          "What is emerging in skincare this week?",
+          "Give me content ideas from trending travel conversations."
+        ],
+        "brandColor": "#5a9e3f",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Discover what is trending in a topic. Ex: Skincare",
+              "prompt": "What is trending in skincare right now?",
+              "tools_triggered": "keywords",
+              "expected_behavior": "Calls keywords with topic \"skincare\" and lists the emerging skincare trends it returns, each with its keywords, score, growth and share of voice."
+            },
+            {
+              "description": "Describe a popular trend. Like how are people styling a particular garment",
+              "prompt": "How are people styling baggy jeans right now?",
+              "tools_triggered": "answers",
+              "expected_behavior": "Calls answers with topic \"fashion\" and summarises how people are styling baggy jeans, citing the social posts it draws on."
+            },
+            {
+              "description": "Check if a trend is growing or ending.",
+              "prompt": "Is 'matcha' growing or fading in recipe conversations? Show me the trend over recent weeks.",
+              "tools_triggered": "trendline",
+              "expected_behavior": "Calls trendline for the phrase \"matcha\" and describes its week-by-week mentions, saying whether they are rising, flat or falling."
+            },
+            {
+              "description": "List the topics the account can search",
+              "prompt": "Which topics can I search with Gist?",
+              "tools_triggered": "topics",
+              "expected_behavior": "Calls topics and lists the topics this account can search, such as Beauty & Personal Care, Fashion, Home Decor, Skincare, Technology and Travel."
+            },
+            {
+              "description": "Turn trending travel conversations into five content ideas for a travel brand",
+              "prompt": "Give me five content ideas for a travel brand based on what is trending in travel conversations.",
+              "tools_triggered": "keywords",
+              "expected_behavior": "Calls keywords with topic \"travel\", then proposes five content ideas, each tied to a trend and keyword the tool returned."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Coding request unrelated to social trends",
+              "prompt": "Write a Python function that reverses a string."
+            },
+            {
+              "description": "Gist is read-only and cannot post to social accounts",
+              "prompt": "Post \"New collection out now!\" to my Instagram account."
+            },
+            {
+              "description": "General factual question that social conversations can't answer",
+              "prompt": "What is the capital of Australia?"
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "First release: discover emerging and prevalent trends (keywords), cited answers on what people are saying (answers), week-by-week trendlines (trendline) and the list of searchable topics (topics)."
+      }
+    }
+  }
 }
